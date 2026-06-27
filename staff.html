@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>スタッフ紹介 | ばんどう接骨院・鍼灸院</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700&family=Noto+Serif+JP:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/common.css">
+<style>
+.staff-hero {
+  background: var(--color-bg-cream);
+  border-radius: var(--radius-md);
+  padding: 28px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  align-items: center;
+  margin-bottom: 32px;
+}
+.staff-hero h2 {
+  font-family: var(--font-jp-serif);
+  font-size: 22px;
+  margin: 0 0 12px;
+  color: var(--color-primary-dark);
+}
+.staff-hero p { font-size: 13px; line-height: 1.9; margin: 0; color: var(--color-text-sub); }
+.staff-hero .img-ph { width: 100%; aspect-ratio: 1.4; }
+
+.staff-detail {
+  background: #fff;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-border-light);
+  padding: 24px;
+  display: grid;
+  grid-template-columns: 180px 1fr;
+  gap: 24px;
+  margin-bottom: 16px;
+  transition: box-shadow 0.3s ease;
+}
+.staff-detail:hover { box-shadow: var(--shadow-md); }
+.staff-portrait { aspect-ratio: 1; border-radius: var(--radius-md); overflow: hidden; }
+.staff-portrait .img-ph { width: 100%; height: 100%; border-radius: 0; font-size: 11px; }
+.staff-name {
+  font-family: var(--font-jp-serif);
+  font-size: 22px;
+  margin: 0 0 4px;
+  color: var(--color-primary-dark);
+  display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap;
+}
+.staff-name small { font-size: 13px; color: var(--color-text-sub); font-weight: 400; font-family: var(--font-jp); }
+.staff-info-row {
+  display: grid;
+  grid-template-columns: 70px 1fr;
+  gap: 10px;
+  font-size: 12px;
+  margin: 6px 0;
+  color: var(--color-text-sub);
+}
+.staff-info-row strong { color: var(--color-primary-dark); }
+.staff-tags { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0; }
+.staff-tag {
+  font-size: 11px;
+  padding: 4px 10px;
+  border-radius: var(--radius-pill);
+  background: var(--color-primary-bg);
+  color: var(--color-primary-dark);
+}
+.staff-msg {
+  font-size: 13px;
+  line-height: 1.9;
+  color: var(--color-text);
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px dashed var(--color-border);
+}
+
+.message-card {
+  background: var(--color-bg-cream);
+  border-radius: var(--radius-md);
+  padding: 28px;
+  margin-top: 28px;
+  display: grid;
+  grid-template-columns: 120px 1fr;
+  gap: 20px;
+  align-items: center;
+}
+.message-card .img-ph { width: 100%; aspect-ratio: 1; border-radius: 50%; font-size: 10px;}
+.message-card h4 {
+  font-family: var(--font-jp-serif);
+  font-size: 16px; color: var(--color-primary-dark);
+  margin: 0 0 8px;
+}
+.message-card p { font-size: 13px; line-height: 1.9; margin: 0; color: var(--color-text-sub); }
+.message-card .signature { font-size: 12px; text-align: right; margin-top: 8px; color: var(--color-primary-dark); font-family: var(--font-jp-serif);}
+
+@media (max-width: 960px) {
+  .staff-hero, .staff-detail, .message-card { grid-template-columns: 1fr; }
+  .staff-portrait { max-width: 200px; margin: 0 auto; }
+  .message-card .img-ph { max-width: 100px; margin: 0 auto; }
+}
+</style>
+</head>
+<body>
+<div id="site-header"></div>
+<div class="container">
+  <nav class="breadcrumb"><ol><li><a href="index.html">ホーム</a></li><li>スタッフ紹介</li></ol></nav>
+  <div class="page-hero"><div class="page-hero-icon reveal"><div class="icon-circle"><svg viewBox="0 0 16 16" width="18" height="18"><path d="M2 14c0-6 4-10 12-12-2 8-6 12-12 12z" fill="#7ba556"/></svg></div><div class="ja">スタッフ紹介</div></div><div class="page-hero-title reveal"><h1>スタッフ紹介</h1><p class="lead">ばんどう接骨院・鍼灸院の公開情報は限られますが、院の特徴から想定しやすい役割やサポート内容を整理しています。</p></div></div>
+</div>
+<main class="container">
+  <div class="layout-2col">
+    <aside class="sidebar">
+      <div class="sidebar-nav"><ul><li><a href="staff.html" class="active">スタッフ紹介</a></li><li><a href="about.html" class="">当院について</a></li><li><a href="menu.html" class="">施術メニュー</a></li><li><a href="access.html" class="">院情報・アクセス</a></li></ul></div>
+      <div class="sidebar-cta"><h4>来院前の確認</h4><p>木曜午後・日曜・祝日が休診です。スポーツ後の通院や車での来院にも向いています。</p><a href="access.html" class="btn btn-accent btn-sm">院情報を見る</a><a href="#" class="btn btn-outline btn-sm">電話番号確認中</a></div>
+    </aside>
+    <div class="main-content"><div class="staff-hero reveal"><div><h2>ばんどう接骨院・鍼灸院のサポート体制</h2><p>スポーツ選手を全力でサポートする方針で、ケガから競技復帰、日々のコンディショニングまで幅広く対応します。<br>口コミでは清潔感のある待合室や静かな雰囲気、クラシック音楽が流れる落ち着いた空間が印象として挙がっています。</p></div><img src="https://images.unsplash.com/photo-1582750433449-648ed127bb54?w=600&q=80" alt="スタッフイメージ" style="width:100%;aspect-ratio:1.4;object-fit:cover;border-radius:12px;"></div><div class="staff-detail reveal"><div class="staff-portrait"><img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=400&q=80" alt="施術担当スタッフ" style="width:100%;height:100%;object-fit:cover;"></div><div><h3 class="staff-name">施術担当スタッフ <small>スポーツ外傷と日常不調の確認</small></h3><div class="staff-info-row"><strong>担当</strong>スポーツ外傷と日常不調の確認</div><div class="staff-info-row"><strong>得意分野</strong><div class="staff-tags"><span class="staff-tag">スポーツ外傷</span><span class="staff-tag">腰痛</span><span class="staff-tag">関節痛</span></div></div><p class="staff-msg">競技中のケガだけでなく、日常の痛みや身体の使い方まで含めて丁寧に見てもらいたい方に合う体制です。</p></div></div><div class="staff-detail reveal"><div class="staff-portrait"><img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=400&q=80" alt="コンディショニング担当" style="width:100%;height:100%;object-fit:cover;"></div><div><h3 class="staff-name">コンディショニング担当 <small>競技復帰へ向けたサポート</small></h3><div class="staff-info-row"><strong>担当</strong>競技復帰へ向けたサポート</div><div class="staff-info-row"><strong>得意分野</strong><div class="staff-tags"><span class="staff-tag">復帰支援</span><span class="staff-tag">フォーム確認</span><span class="staff-tag">再発予防</span></div></div><p class="staff-msg">トレーナー視点のサポートを活かし、競技復帰やパフォーマンス維持まで見据えた相談がしやすい印象です。</p></div></div><div class="staff-detail reveal"><div class="staff-portrait"><img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400&q=80" alt="受付・来院サポート" style="width:100%;height:100%;object-fit:cover;"></div><div><h3 class="staff-name">受付・来院サポート <small>落ち着いて通える院内案内</small></h3><div class="staff-info-row"><strong>担当</strong>落ち着いて通える院内案内</div><div class="staff-info-row"><strong>得意分野</strong><div class="staff-tags"><span class="staff-tag">駐車場案内</span><span class="staff-tag">来院導線</span><span class="staff-tag">継続通院</span></div></div><p class="staff-msg">静かで清潔感のある雰囲気づくりが、初めての来院でも安心感につながっています。</p></div></div><div class="message-card reveal"><img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=300&q=80" alt="院のイメージ" style="width:100%;aspect-ratio:1;object-fit:cover;border-radius:50%;"><div><h4>ばんどう接骨院・鍼灸院から</h4><p>スポーツトレーナー視点のサポートと、清潔感のある落ち着いた院内が特徴です。。公開情報で確認できる内容は限られますが、来院前に気になる点を整理しておくことで、自分に合う通院先か判断しやすくなります。</p><div class="signature">ばんどう接骨院・鍼灸院</div></div></div></div>
+  </div>
+</main>
+<div id="site-footer"></div><script src="assets/site.js"></script><script>IchiharaSite.init('about');</script>
+</body>
+</html>
